@@ -33,7 +33,7 @@ To use this feature, add the following to your `devcontainer.json` file:
 }
 ```
 
-Learn more about this feature by seeing the [feature's README](https://github.com/ryanlua/features/tree/HEAD/src/rojo).
+Learn more about this feature by seeing the [feature's README](https://github.com/ryanlua/features/tree/main/src/rojo).
 
 ## Template
 
